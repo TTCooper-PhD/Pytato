@@ -99,6 +99,7 @@ EVs are assumed right-side-out. **The mapping must be reviewed by a domain exper
 - I/L are isobaric and are treated as equivalent for mapping. Mapping reports when this matters.
 - **Observable region lane**: for each enzyme and protein, the stretches that can yield a peptide of detectable length and mass.
 - Low-specificity enzymes (thermolysin, proteinase K) require digestion QC (section 8.4).
+- **Digestion profiles.** A registry entry can carry an optional protocol profile: enzyme-to-protein ratio, time, temperature, and the empirical missed-cleavage rate and peptide-length distribution estimated from data. Limited digestion (for example thermolysin at 1:500 to 1:2000 for 30 to 60 minutes, tuned for longer peptides) does not follow the idealised cleavage rule, so the observable-region lane, in-silico digestion, and the dual-enzyme statistics use the empirical profile where one exists. Profiles are versioned and recorded in provenance.
 
 ---
 
